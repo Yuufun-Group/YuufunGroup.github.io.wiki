@@ -1,1 +1,1 @@
-Welcome to the YuufunGroup.github.io wiki!
+请点击Page，移步榆欢小组主页哦！
